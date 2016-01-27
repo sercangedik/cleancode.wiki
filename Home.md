@@ -31,3 +31,47 @@ more context to a name than is necessary.
 
 ##Chapter 3 - Functions
 
+### Small !
+
+* The first rule of functions is that they should be small. The second rule of functions is that
+they should be smaller than that.
+
+### Do One Thing
+
+* Functions should do one thing. They should do it well. They sould do it only.
+
+### The Stepdown Rule
+
+* image.
+
+### Use Descriptive Names
+
+* Don’t be afraid to make a name long. A long descriptive name is better than a short enigmatic name.
+
+### Don't Repeat Yourself !
+
+## Chapter 4 - Comments 
+
+### Don’t comment bad code—rewrite it.
+
+* Formatting
+* Clarification
+* TODO
+* Journal
+* Position Markers
+
+## Chapter 5 - Formatting
+
+* Vertical Formatting
+* Horizontal Formatting
+
+### Team Rules
+* A team of developers should agree upon a single formatting style.
+
+### Chapter 6 - Objects and Data Structures
+
+* TODO
+
+### Chapter 7 - Error Handling
+
+* Use Exceptions Rather Than Return Codes
