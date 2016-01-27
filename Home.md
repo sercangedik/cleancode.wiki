@@ -68,10 +68,10 @@ they should be smaller than that.
 ### Team Rules
 * A team of developers should agree upon a single formatting style.
 
-### Chapter 6 - Objects and Data Structures
+## Chapter 6 - Objects and Data Structures
 
 * TODO
 
-### Chapter 7 - Error Handling
+## Chapter 7 - Error Handling
 
 * Use Exceptions Rather Than Return Codes
