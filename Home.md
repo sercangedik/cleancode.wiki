@@ -70,8 +70,64 @@ they should be smaller than that.
 
 ## Chapter 6 - Objects and Data Structures
 
-* TODO
+### Law of Demeter 
+* Talk to Friends Not to Strangers
+
+### Data Transfer Objects
+* A class with public variables and no functions
+
+### Train Wrecks
 
 ## Chapter 7 - Error Handling
 
-* Use Exceptions Rather Than Return Codes
+### Use Exceptions Rather Than Return Codes
+* It is easy to forget
+* Provide context with exceptions
+
+## Avoid pass null && return null
+
+## Chapter 8 - Boundaries
+* Write test for the third-party code for understanding
+* Abstraction
+
+## Chapter 9 - Unit Tests
+
+### The Three Laws of TDD
+* You may not write production code until you have written a failing unit test.
+* You may not write more of a unit test than is sufficient to fail, and not compiling is failing.
+* You may not write more production code than is sufficient to pass the currently failing test.
+ 
+### Tests enable the -ilities
+* Flexible
+* Maintainable
+* Reusable
+
+### Why ?
+* If you have tests, you do not fear making changes to the code.
+
+### Keeping test clean
+* Readability
+* Readability
+* Readability
+
+### One Assert per Test
+* Single conclusion that is quick and easy to understand.
+
+### Single Concept per Test
+* Test a single concept in each test function.
+
+### F.I.R.S.T.
+* Fast (Tests should be fast)
+* Independent (Tests should not depend on each other)
+* Repeatable (Tests should be repeatable in any environment)
+* Self Validating (The tests should have a boolean output)
+* Timely (The tests need to be written in a timely fashion)
+
+## Chapter 10 - Classes
+
+* Again stepdown rule
+* Classes should be small 
+* The single responsibility principle (One responsibility—one reason to change)
+
+## Chapter 11 - Systems
+
