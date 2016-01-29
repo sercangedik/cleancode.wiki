@@ -5,7 +5,7 @@
 ### İzci Kuralı
  _Kamp kurduğunuz yeri kamp kurmadan önceki halinden daha temiz bırakın._ 
 
-### **Üstadlar için Clean Code nedir ?**
+### **What is the clean code for masters ?**
 
 * **Bjarne Stroustrup :** Elegant and efficient.
 * **Grady Booch :** Simple and direct.
